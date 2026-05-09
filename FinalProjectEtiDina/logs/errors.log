@@ -1,0 +1,24 @@
+[01/01/2026 21:41:24] ERROR: [POST] /auth/login >> Status: 401 >> Error: אימייל או סיסמה שגויים
+[01/01/2026 21:52:39] ERROR: [POST] /auth/login >> Status: 500 >> Error: Cannot set headers after they are sent to the client
+[01/01/2026 21:53:58] ERROR: [POST] /auth/login >> Status: 500 >> Error: Cannot set headers after they are sent to the client
+[01/01/2026 21:54:43] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT1_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 21:55:17] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT1_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 21:56:08] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT2_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:02:06] ERROR: [POST] /auth/login >> Status: 500 >> Error: Cannot set headers after they are sent to the client
+[01/01/2026 22:02:41] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT1_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:03:49] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT1_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:04:06] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "67890abcdef123456789012" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:10:36] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "67890abcdef123456789012" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:11:08] ERROR: [POST] /student/submissions >> Status: 500 >> Error: Submission validation failed: assignmentId: Cast to ObjectId failed for value "YOUR_ASSIGNMENT2_ID_HERE" (type string) at path "assignmentId" because of "BSONError"
+[01/01/2026 22:26:15] ERROR: [PUT] /teacher/submissions/987654321/6956cebd9113c278f42f4691 >> Status: 500 >> Error: Cast to ObjectId failed for value "987654321" (type string) at path "studentId" for model "Submission"
+[01/01/2026 22:28:41] ERROR: [PUT] /teacher/submissions/987654321/6956d509a87ed229755ad03d >> Status: 500 >> Error: Cast to ObjectId failed for value "987654321" (type string) at path "studentId" for model "Submission"
+[01/01/2026 22:29:04] ERROR: [PUT] /teacher/submissions/987654321/6956d568a87ed229755ad041 >> Status: 500 >> Error: Cast to ObjectId failed for value "987654321" (type string) at path "studentId" for model "Submission"
+[01/01/2026 22:30:48] ERROR: [PUT] /teacher/submissions/987654321/67890abcdef123456789012%0A >> Status: 500 >> Error: Cast to ObjectId failed for value "67890abcdef123456789012\n" (type string) at path "assignmentId" for model "Submission"
+[01/01/2026 22:31:33] ERROR: [PUT] /teacher/submissions/6956d2abb95a38d7c11cf9e9/67890abcdef123456789012%0A >> Status: 500 >> Error: Cast to ObjectId failed for value "67890abcdef123456789012\n" (type string) at path "assignmentId" for model "Submission"
+[01/01/2026 22:32:35] ERROR: [PUT] /teacher/submissions/987654321/6956d568a87ed229755ad041%0A >> Status: 500 >> Error: Cast to ObjectId failed for value "6956d568a87ed229755ad041\n" (type string) at path "assignmentId" for model "Submission"
+[01/01/2026 22:34:21] ERROR: [PUT] /teacher/submissions/987654321/6956d568a87ed229755ad041%0A >> Status: 500 >> Error: Cast to ObjectId failed for value "6956d568a87ed229755ad041\n" (type string) at path "assignmentId" for model "Submission"
+[01/01/2026 22:52:34] ERROR: [PUT] /teacher/submissions/987654321/6956d568a87ed229755ad041%0A >> Status: 500 >> Error: Cast to ObjectId failed for value "6956d568a87ed229755ad041\n" (type string) at path "assignmentId" for model "Submission"
+[02/01/2026 00:00:57] ERROR: [POST] /auth/login >> Status: 401 >> Error: אימייל או סיסמה שגויים
+[02/01/2026 00:00:58] ERROR: [POST] /auth/login >> Status: 401 >> Error: אימייל או סיסמה שגויים
+[02/01/2026 00:01:12] ERROR: [POST] /auth/login >> Status: 401 >> Error: אימייל או סיסמה שגויים
+[03/01/2026 21:17:05] ERROR: [POST] /auth/login >> Status: 401 >> Error: אימייל או סיסמה שגויים
